@@ -1,7 +1,7 @@
 # LearnSphere
 
 ![Repo visitors](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Wolfi-OwO/Wolfi-OwO/main/traffic/badges/learnsphere.json)
-![Views](https://hits.sh/github.com/Wolfi-OwO/learnsphere.svg?label=views&color=2f6f9f)
+![Views](https://www.woofi-developments.at/api/views/learnsphere.svg)
 
 ## Overview
 
